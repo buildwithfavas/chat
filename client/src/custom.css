@@ -1,0 +1,133 @@
+:root {
+  --primary-color: #007bff;
+  --primary-hover: #0056b3;
+  --secondary-color: #6c757d;
+  --bg-color: #f8f9fa;
+  --surface-color: #ffffff;
+  --text-color: #343a40;
+  --border-radius: 1rem;
+  --box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  background-color: var(--surface-color);
+}
+
+.btn {
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.form-control {
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  border-color: var(--primary-color);
+}
+
+/* Sidebar Styles */
+.sidebar-container {
+  background-color: var(--surface-color);
+  border-right: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nav-tabs {
+  border-bottom: none;
+}
+
+.nav-pills .nav-link {
+  border-radius: 0.5rem;
+  color: var(--secondary-color);
+  transition: all 0.2s;
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--surface-color);
+  color: var(--primary-color);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-weight: 600;
+}
+
+.list-group-item {
+  border: none;
+  border-radius: 0.5rem !important;
+  margin-bottom: 0.25rem;
+  transition: background-color 0.2s;
+}
+
+.list-group-item:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.list-group-item.active {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+/* Chat Bubble Styles */
+.message-bubble {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  max-width: 75%;
+  min-width: fit-content;
+  position: relative;
+  word-break: break-word;
+}
+
+.message-sent {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: var(--border-radius) var(--border-radius) 0
+    var(--border-radius);
+  align-self: flex-end;
+}
+
+.message-received {
+  background-color: #e9ecef;
+  color: var(--text-color);
+  border-radius: var(--border-radius) var(--border-radius) var(--border-radius)
+    0;
+  align-self: flex-start;
+}
+
+.chat-container {
+  background-color: #ffffff;
+}
+
+/* Remove focus outlines */
+button:focus,
+.btn:focus,
+.nav-link:focus,
+.list-group-item:focus,
+.tab-content:focus,
+.tab-pane:focus {
+  outline: none;
+  box-shadow: none;
+}
